@@ -155,5 +155,102 @@ print(string.format(name = "Vann Sona"))
 
 txt = "My name is {0}, I'm {age}".format("Vann Sona", age = 19)
 print(txt)
+txt = "Hehhe hi, {0}"
+print(txt.format("sona"))
 
-# format_map() : 
+# format_map() : method formats the specified values of a dictionary and insert them inside the string's placeholders.
+
+myValue = {"name" : "Sona", "age" : 19}
+myText = "Hello, my name is {name}. I am {age} years old"
+print(myText.format_map(myValue))
+
+myValue = {'brand' : 'Ford', "year" : 2000}
+myText = "I have a car brand {brand} that made in {year}".format_map(myValue)
+print(myText)
+
+# index() : finds the first occurrence of the specified value.
+'''string.index(value, start, end)'''
+txt = "Hello, welcome to python"
+print(txt.index("e", 1, 5))
+
+x = txt.index("e")
+print(x)
+
+txt = "yHAHAH"
+c = txt.index("y") # 
+b = txt.find("o") # return -1 when there is no "o" in string
+print(c)
+print(b)
+
+
+# isalnum() : returns True if all the characters are alphanumeric, meaning alphabet letter (a-z) and numbers (0-9). Example of characters that are not alphabet letters: (space)!#%&? etc.
+
+txt = "][]"
+print(txt.isalnum())
+txt = "123"
+print(txt.isalnum())
+
+
+# isalpha() :  returns True if all the characters are alphabet letters (a-z). Example of characters that are not alphabet letters: (space)!#%&? etc.
+
+txt = "123"
+print(txt.isalpha())
+
+txt = "HelloGuy" 
+print(txt.isalnum())
+
+# isascii() : returns True if all the characters are ascii characters  (a-z).
+
+char = "00"
+print(char.isascii())
+
+# isdecimal() : returns True if all the characters are decimals (0-9). This method can also be used on unicode objects. See example below.
+
+string = "\u0030" # unicode for 0
+print(string.isdecimal())
+string = "\u0047"
+print(string.isdecimal())
+
+# isdigit() : returns True if all the characters are digits, otherwise False.
+
+a = "\u0047"
+print(a.isdigit())
+b = "\u00B2"
+print(b.isdigit())
+
+# isidentifier() : returns True if the string is a valid identifier, otherwise False. A string is considered a valid identifier if it only contains alphanumeric letters (a-z) and (0-9), or underscores (_). A valid identifier cannot start with a number, or contain any spaces. Everythind is like naming the variable
+
+a = "Hello"
+print(a.isidentifier())
+b = "2hello"
+print(b.isidentifier())
+c = "hello guy"
+print(c.isidentifier())
+d = "Hello_guy"
+print(d.isidentifier())
+e = "_h1"
+print(e.isidentifier())
+
+# islower() : returns True if all the characters are in lower case, otherwise False. Numbers, symbols and spaces are not checked, only alphabet characters.
+
+string1 = "hello what's up guys!"
+string2 = "Hello what's up guys!" 
+print(string1.islower()) # True
+print(string2.islower()) # False
+
+# isnumeric() : returns True if all the characters are numeric (0-9), otherwise False. Exponents, like ² and ¾ are also considered to be numeric values. "-1" and "1.5" are NOT considered numeric values, because all the characters in the string must be numeric, and the - and the . are not.
+
+print("Numeric")
+num = "123"
+print(num.isnumeric())
+num = "ass"
+print(num.isnumeric())
+num = "12c"
+print(num.isnumeric())
+num = "-2"
+print(num.isnumeric())
+num = "1.5"
+print(num.isnumeric()) # not numeric
+
+# 
+
