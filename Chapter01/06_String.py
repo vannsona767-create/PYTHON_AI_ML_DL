@@ -252,5 +252,89 @@ print(num.isnumeric())
 num = "1.5"
 print(num.isnumeric()) # not numeric
 
-# 
+# isprintable() : Returns True if all characters in the string are printable
+
+string = "Hello"
+print(string.isprintable())
+
+string = '3'
+print(string.isprintable())
+
+# isspace() :
+
+string = " "
+print(string.isspace())     # true
+
+string = "fhf"
+print(string.isspace())     # false
+
+# istitle() : Returns True if the string follows the rules of a title
+
+string = "Hello"
+print(string.istitle())
+
+s = "sona"
+print(s.istitle())
+
+s = "22 sona"
+print(s.istitle())
+
+# isupper() : Returns True if all characters in the string are upper case
+
+s = "HELLO"
+print(s.isupper())
+
+s = "helHGD"
+print(s.isupper())
+
+s = "hhhhhhhhhhhhh"
+print(s.isupper())
+
+# join() : Joins the elements of an iterable to the end of the string
+
+myTuple = ("Vann", "Sokha", "Loune","Samnang")
+# name = "Sona"
+print("#".join(myTuple))
+
+# ljust() : Returns a left justified version of the string
+
+string = "Hello"
+txt = "This my first day at university"
+print(string.ljust(20) + txt)
+
+# lower() : Converts a string into lower case
+
+string = "HELLO"
+print(string.lower())
+
+# lstip() : Returns a left trim version of the string
+
+txt = "     banana      "
+print("all of fruit", txt.lstrip(), "is my favorite")
+
+# maketrans() : Returns a translation table to be used in translations
+
+string = "Hello"
+mytable = str.maketrans("H", "S")
+print(string.translate(mytable))
+
+# partition() : Returns a tuple where the string is parted into three parts
+
+string = "Banana is my favorite fruit"
+print(string.partition("my"))
+
+# repace() : Returns a string where a specified value is replaced with a specified value
+
+string = "Hello guy, this is my first day at university"
+print(string.replace("guy", "sona"))
+
+# rfind() : Searches the string for a specified value and returns the last position of where it was found
+        # turn -1 if the string is not found
+string = "My name is Sona, this name \"Sona\" is named by my mom"
+
+print(string.rfind("Sona", 0, 100))
+
+
+
+
 
